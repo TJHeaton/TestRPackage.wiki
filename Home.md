@@ -6,6 +6,12 @@ Steps carried out to create this R package (following the steps in the tutorial 
 * From RStudio console `usethis::create_github_token()`, which opens a page in github for creating the token. 
 * From the RStudio console `gitcreds::gitcreds_set()` and enter this token.
 
-2. Created a project from the github repository
+3. Created a project from the github repository by typing the following in the RStudio (change the path to your own):
+`usethis::create_from_github("https://github.com/sara-amira-alassam/TestRPackage.git", destdir= "~/Documents/myRProjects")`
+
+4. Turn this into a package using the following command, confirming that you are happy to overwrite files:
+`create_package("~/Documents/myRProjects/TestRPackage")`
+
+
 
 
