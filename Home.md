@@ -10,7 +10,9 @@ Steps carried out to create this R package (following the steps in the tutorial 
 `usethis::create_from_github("https://github.com/sara-amira-alassam/TestRPackage.git", destdir= "~/Documents/myRProjects")`
 
 4. Turn this into a package using the following command, confirming that you are happy to overwrite files:
-`create_package("~/Documents/myRProjects/TestRPackage")`
+`create_package("~/Documents/myRProjects/TestRPackage")`. Commit and push to the repo.
+
+5. Set up an action to run the check package command on every push `[usethis::use_github_action_check_standard()](https://usethis.r-lib.org/reference/github_actions.html)`
 
 
 
