@@ -16,11 +16,20 @@ Steps carried out to create this R package (following the steps in the tutorial 
 
 6. Set the license type `use_mit_license()`. Commit and push to the repo. The actions to check should pass (no email).
 
-7. Declare which packages you need to use functions from by calling `use_package(<package_name>)`. Note that all this does is add the package to the “Imports” section of `DESCRIPTION` so this can be removed at a later point if the package is not needed.
+7. Declare which packages you need to use functions from by calling `use_package(<package_name>)`. Note that all this does is add the package to the “Imports” section of `DESCRIPTION` so this can be removed at a later point if the package is not needed. Commit and push to the repo.
 
-8. Create some R code e.g. to create the file containing a set of functions `use_r("walker_bivar_dirichlet")` and insert the function(s) in the files. 
+8. Create some R code e.g. to create the file containing a set of functions `use_r("walker_bivar_dirichlet")` and insert the function(s) in the files. Commit and push.
 * Note there should be no lines of script, everything should be contained within the function
 * Make calls to functions in other packages using the notation `package_name::package_function`
+* You can test the function interactively using `load_all()` then calling the function in the console.
+
+9. Document the functions which we want to expose in the package. In RStudio click on the function then use `Code > Insert roxygen skeleton` and fill in the sections. Then generate the documentation using `document()`. Commit and push.
+
+10. Add tests for functions. First type `use_testthat()` which declares our intentions to write tests. Then for each test suite you want to write type e.g. `use_test("walker_bivar_dirichlet")`. See [here](https://r-pkgs.org/testing-basics.html#create-a-test) for examples of how to write tests. You can run the tests interactively or using `test()` in the console. Commit and push. Note the tests will now be run as part of the github actions, and you'll receive an email if they fail.
+
+11. Add a README file using `use_readme_rmd()`, edit the template README.Rmd then call `build_readme()` to generate the README.md file.
+
+12. Run a final check using `check()`. Now we can use `install()` to install the package.
 
 
 
