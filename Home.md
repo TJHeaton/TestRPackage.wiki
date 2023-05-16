@@ -32,4 +32,15 @@ Steps carried out to create this R package (following the steps in the tutorial 
 12. Run a final check using `check()`. Now we can use `install()` to install the package.
 
 
+### There are some further steps needed to build the PDF manual:
+
+1. Install the TinyTex package: `install.packages("tinytex")`.
+
+2. Install tinytex: `tinytex::install_tinytex()`.
+
+3. Install the makeindex LateX package: `tinytex::tlmgr_install("makeindex")`
+
+4. Quit RStudio and start up again, the load the devtools package again (`library(devtools)`).
+
+5. Call the command `build_manual()`. This should build a PDF manual at the same level as the root directory (i.e. outside of the root directory).
 
