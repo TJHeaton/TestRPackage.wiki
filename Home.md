@@ -1,13 +1,18 @@
 Steps carried out to create this R package (following the steps in the tutorial [here](https://r-pkgs.org/Whole-game.html) closely)
 
 1. Created this repository on github - see [here](https://happygitwithr.com/new-github-first.html#make-a-repo-on-github-2)
+ * Set to MIT licence
+ * Use .gitignore and choose R
 
-2. Ensured that there was a personal access token set up on my laptop
-* From RStudio console `usethis::create_github_token()`, which opens a page in github for creating the token. 
-* From the RStudio console `gitcreds::gitcreds_set()` and enter this token.
+2. Open RStudio, and type `library(devtools)`.
+
+3. Ensured that there was a personal access token set up on my laptop (you might not need to do this, if you've already set one up in the past, so you can try the step below and come back to this if you get a "Bad credentials" error.
+* From RStudio console `usethis::create_github_token()`, which opens a page in github on your browser for creating the token. Leave all the checkboxes default options.
+* From the RStudio console `gitcreds::gitcreds_set()` and enter this token (or replace an existing token).
 
 3. Created a project from the github repository by typing the following in the RStudio (change the path to your own):
 `usethis::create_from_github("https://github.com/sara-amira-alassam/TestRPackage.git", destdir= "~/Documents/myRProjects")`
+* For the first argument, you can get this from the main github page for your repository, by clicking the green code button then the copy next to the URL.
 
 4. Turn this into a package using the following command, confirming that you are happy to overwrite files:
 `create_package("~/Documents/myRProjects/TestRPackage")`. Commit and push to the repo.
