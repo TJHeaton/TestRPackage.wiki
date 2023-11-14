@@ -11,11 +11,11 @@ Steps carried out to create this R package (following the steps in the tutorial 
 * From the RStudio console `gitcreds::gitcreds_set()` and enter this token (or replace an existing token).
 
 4. Created a project from the github repository by typing the following in the RStudio (change the path to your own):
-`usethis::create_from_github("https://github.com/sara-amira-alassam/TestRPackage.git", destdir= "~/Documents/myRProjects")`
+`usethis::create_from_github("https://github.com/sara-amira-alassam/TestRPackage.git", destdir= "~/Documents/myRProjects")`, this will then open a new session in RStudio for your project.
 * For the first argument, you can get this from the main github page for your repository, by clicking the green code button then the copy next to the URL.
 
-5. Turn this into a package using the following command, confirming that you are happy to overwrite files:
-`create_package("~/Documents/myRProjects/TestRPackage")`. Commit and push to the repo.
+5. You will need to enter `library(devtools)` again for the new session. Turn this into a package using the following command, confirming that you are happy to overwrite files:
+`create_package("~/Documents/myRProjects/TestRPackage")`. This will open a new R window, the difference you will notice is the 'Build' tab in the top right, which was not present in your original window. Commit all the changes and push to the repo.
 
 6. Set up an action to run the check package command on every push `usethis::use_github_action_check_standard()`. Commit and push to the repo. The actions to check should fail and you should receive and email.
 
