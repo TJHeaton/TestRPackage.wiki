@@ -17,7 +17,7 @@ Steps carried out to create this R package (following the steps in the tutorial 
 5. You will need to enter `library(devtools)` again for the new session. Turn this into a package using the following command, confirming that you are happy to overwrite files:
 `create_package("~/Documents/myRProjects/TestRPackage")`. This will open a new R window, the difference you will notice is the 'Build' tab in the top right, which was not present in your original window. Commit all the changes and push to the repo.
 
-6. Set up an action to run the check package command on every push `usethis::use_github_action_check_standard()`. Commit and push to the repo. The actions to check should fail and you should receive and email.
+6. Set up an action to run the check package command on every push `usethis::use_github_action_check_standard()`. Commit and push to the repo. The actions to check should fail and you should receive and email. You can check on the progress of the checks if you go to the git hub page for the repository and click on the 'actions' tab.
 
 7. Set the license type `use_mit_license()`. Commit and push to the repo. The actions to check should pass (no email).
 
