@@ -32,6 +32,10 @@ Steps carried out to create this R package (following the steps in the tutorial 
 
 11. Add tests for functions. First type `use_testthat()` which declares our intentions to write tests. Then for each test suite you want to write type e.g. `use_test("walker_bivar_dirichlet")`. See [here](https://r-pkgs.org/testing-basics.html#create-a-test) for examples of how to write tests. You can run the tests interactively or using `test()` in the console. Commit and push. Note the tests will now be run as part of the github actions, and you'll receive an email if they fail.
 
+Some tips for debugging tests if they fail:
+* If you want to skip some tests in a file you can type `skip("some reason for skipping")` at the beginning of the test (i.e. within the `test_that` block.
+* If you want to use the debugging tools within a test, put the command `browser()` within the test wherever you want to bring up the debugging tool, then in the console window type `test_active_file()`. This will then enter debug mode so you can see what values the variables have mid test and proceed line by line.
+
 12. Add a README file using `use_readme_rmd()`, edit the template README.Rmd then call `build_readme()` to generate the README.md file.
 
 13. Run a final check using `check()`. Now we can use `install()` to install the package.
