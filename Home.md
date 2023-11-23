@@ -28,7 +28,7 @@ Steps carried out to create this R package (following the steps in the tutorial 
 * Make calls to functions in other packages using the notation `package_name::package_function`
 * You can test the function interactively using `load_all()` then calling the function in the console.
 
-10. Document the functions which we want to expose in the package. In RStudio click on the function then use `Code > Insert roxygen skeleton` and fill in the sections. Then generate the documentation using `document()`. Commit and push.
+10. Document the functions which we want to expose in the package. In RStudio click on the function then use `Code > Insert roxygen skeleton` (which you can also get by clicking the magic wand icon) and fill in the sections. Then generate the documentation by typing `document()` into the console window. Commit and push.
 
 11. Add tests for functions. First type `use_testthat()` which declares our intentions to write tests. Then for each test suite you want to write type e.g. `use_test("walker_bivar_dirichlet")`. See [here](https://r-pkgs.org/testing-basics.html#create-a-test) for examples of how to write tests. You can run the tests interactively or using `test()` in the console. Commit and push. Note the tests will now be run as part of the github actions, and you'll receive an email if they fail.
 
