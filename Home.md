@@ -93,3 +93,7 @@ Some tips for debugging tests if they fail:
 "kerr"
 ```
 9. Make sure to remember to commit and push your changes.
+
+### Useful links:
+
+[Formatting documentation](https://roxygen2.r-lib.org/articles/formatting.html)
