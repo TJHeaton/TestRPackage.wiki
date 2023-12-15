@@ -72,8 +72,6 @@ Some tips for debugging tests if they fail:
 
 8. To document your data, create an R script in the R directory R/data.R. You can add documentation as follows:
 
-9. Make sure to remember to commit and push your changes.
-
 ```
 #' Example real-life data - Irish Rath
 #'
@@ -94,3 +92,4 @@ Some tips for debugging tests if they fail:
 #' @source <http://doi.org/10.1016/j.jas.2013.09.002>
 "kerr"
 ```
+9. Make sure to remember to commit and push your changes.
