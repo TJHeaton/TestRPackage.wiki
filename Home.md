@@ -36,7 +36,7 @@ Some tips for debugging tests if they fail:
 * If you want to skip some tests in a file you can type `skip("some reason for skipping")` at the beginning of the test (i.e. within the `test_that` block).
 * If you want to use the debugging tools within a test, put the command `browser()` within the test wherever you want to bring up the debugging tool, then in the console window type `test_active_file()`. This will then enter debug mode so you can see what values the variables have mid test and proceed line by line.
 
-12. Add a README file using `use_readme_rmd()`, edit the template README.Rmd then call `build_readme()` to generate the README.md file.
+12. Add a README file using `use_readme_rmd()`, edit the template README.Rmd then call `build_readme()` to generate the README.md file. The "README.Rmd" can contain code chunks that will be run when `build_readme()` with the output generated in the README.md file.
 
 13. Run a final check using `check()`. Now we can use `install()` to install the package.
 
@@ -93,6 +93,16 @@ Some tips for debugging tests if they fail:
 "kerr"
 ```
 9. Make sure to remember to commit and push your changes.
+
+### To add a vignette
+
+1. Using the command `use_vignette("my-vignette")` with "my-vignette" replaced with the name. This will make some changes to the DESCRIPTION file, and creates a file vignettes/my-vignette.Rmd. 
+
+2. Add prose and code chuncks to the vignette, in the same way as for the README.rmd file.
+
+3. There are two ways to preview the vignette:
+(a) The first way uses a _temporarily installed development version_ of the package. In the console, type `build_rmd("vignettes/my-vignette.Rmd")`
+(b) The second way uses the latest installed version of the package. This means it doesn't use the version of the functions that you see when you use `load_all()` - instead you much first check and build the package using the build tools. Only then can you use the 'knit' button.
 
 ### Useful links:
 
