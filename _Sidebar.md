@@ -1,5 +1,5 @@
 Useful links
 
-* [Creating R packages](https://r-pkgs.org/Whole-game.html)
+* [R packages guide](https://r-pkgs.org/)
 
-* [Formatting documentation](https://roxygen2.r-lib.org/articles/formatting.html)
+* [Formatting Roxygen](https://roxygen2.r-lib.org/articles/formatting.html)
