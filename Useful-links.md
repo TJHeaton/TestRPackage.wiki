@@ -1,1 +1,2 @@
+* A detailed guide for creating R packages here: [Creating R packages](https://r-pkgs.org/Whole-game.html) closely
 * A guide to the mark-up for Roxygen documentation: [Formatting documentation](https://roxygen2.r-lib.org/articles/formatting.html)
