@@ -1,5 +1,9 @@
 Welcome to the TestRPackage wiki!
 
-See the pages listed on the right for some instructions related to creating R packages
+[[1.-Creating-a-package]]
+
+[[2.-Adding-data]]
+
+[[3.-Edit-documentation]]
 
 
