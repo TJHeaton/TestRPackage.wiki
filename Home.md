@@ -4,6 +4,6 @@ Welcome to the TestRPackage wiki!
 
 [[2.-Adding-data]]
 
-[[3.-Edit-documentation]]
+[[3.-Editing-documentation]]
 
 
