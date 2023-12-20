@@ -1,6 +1,6 @@
 Welcome to the TestRPackage wiki!
 
-[[1.-Creating-a-package]]
+[[1. Creating a package]]
 
 [[2.-Adding-data]]
 
