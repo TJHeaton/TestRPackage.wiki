@@ -1,1 +1,1 @@
-Add some links here
+* A guide to the mark-up for Roxygen documentation: [Formatting documentation](https://roxygen2.r-lib.org/articles/formatting.html)
