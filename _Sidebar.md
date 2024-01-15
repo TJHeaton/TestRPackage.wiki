@@ -4,4 +4,4 @@ Useful links
 
 * [Formatting Roxygen](https://roxygen2.r-lib.org/articles/formatting.html)
 
-* [Maintaing the package website](https://pkgdown.r-lib.org/)
+* [Maintaining the package website](https://pkgdown.r-lib.org/)
