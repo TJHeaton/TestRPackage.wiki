@@ -8,4 +8,4 @@ Welcome to the TestRPackage wiki!
 
 [[4. Adding Cpp]]
 
-[[4. Development-cycle-and-CRAN]]
+[[5. Development-cycle-and-CRAN]]
